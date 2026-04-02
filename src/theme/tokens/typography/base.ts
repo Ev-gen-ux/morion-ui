@@ -1,0 +1,33 @@
+export const typographyBase = {
+  fontFamily: {
+    monospace: 'monospace',
+    base: 'inter',
+  },
+  fontSize: {
+    h1: '48px',
+    h2: '40px',
+    h3: '32px',
+    h4: '24px',
+    h5: '20px',
+    h6: '16px',
+    base: '16px',
+    small: '14px',
+    extraSmall: '12px',
+  },
+  lineHeight: {
+    h1: '56px',
+    h2: '48px',
+    h3: '40px',
+    h4: '32px',
+    h5: '32px',
+    h6: '24px',
+    base: '24px',
+    small: '20px',
+    extraSmall: '16px',
+  },
+  fontWeight: {
+    regular: 'regular',
+    medium: 'medium',
+    semiBold: 'semibold',
+  },
+} as const
